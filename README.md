@@ -1,6 +1,6 @@
 # Cauldron Wash
 
-Server-side Fabric mod for Minecraft **26.2**. A water cauldron strips the dye from **any** coloured item,
+Server-side Fabric mod for Minecraft **26.3**. A water cauldron strips the dye from **any** coloured item,
 not just the six dyed-armour pieces vanilla handles. Vanilla clients need nothing installed.
 
 ## What washes
@@ -117,6 +117,9 @@ Run on 18.11.2026 with the whole 38-mod server set: 10/10 ok, zero `ERROR` lines
 
 ## Changes
 
+**1.0.2** — ported to Minecraft 26.3 (Fabric API 0.169.0+26.3). No code changes were needed: the cauldron
+dispatcher, its mixin target and the colour tables are unchanged; only the build versions moved.
+
 **1.0.1** — `/cauldronwash reload`: the config is no longer read only once at startup; the water dispatcher
 is updated without a restart.
 
@@ -126,5 +129,5 @@ is updated without a restart.
 .\gradlew.bat build
 ```
 
-Jar lands in `build/libs/cauldronwash-1.0.1.jar`. Minecraft 26.x ships unobfuscated, so there is no
+Jar lands in `build/libs/cauldronwash-1.0.2.jar`. Minecraft 26.x ships unobfuscated, so there is no
 `mappings` line and dependencies are plain `implementation`.
